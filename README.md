@@ -1,5 +1,11 @@
 # 🌿 Green Faucet - The eco-friendly Luna Classic faucet
 
+<p align="center">
+  <img src="./faucet-screenshot.png"
+       alt="Green Faucet – Luna Classic Faucet"
+       width="800">
+</p>
+
 ## 🌍 Introduction
 Welcome to the **Green Faucet**, an eco-friendly and community-driven **Luna Classic (LUNC) faucet**. This faucet rewards delegators of the [greenfriendlylabs 🌱 validator](https://validator.info/terra-classic/terravaloper1l9q4guus5vjxl84d5qea068vcen32l04j55fya) with free LUNC - without ads, just through staking and pure blockchain generosity. Our goal is to help spread the word about LUNC and support its ecosystem in a sustainable way.
 
